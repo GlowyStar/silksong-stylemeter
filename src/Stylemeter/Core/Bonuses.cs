@@ -137,6 +137,7 @@ namespace Stylemeter.Core
         public static readonly BonusDef GetOverHere = new BonusDef("GET OVER HERE!", 100, Scaling.Action, Air);
         // A near miss: an enemy attack passed right by Hornet in a jump or a dash.
         public static readonly BonusDef Graze = new BonusDef("GRAZE", 25, Scaling.Move, Air);
+        public static readonly BonusDef CloseCall = new BonusDef("CLOSE CALL", 60, Scaling.Action, Air);
 
         // 3. Clash and parry.
         public static readonly BonusDef Clash = new BonusDef("CLASH", 50, Scaling.Move, Clashes);

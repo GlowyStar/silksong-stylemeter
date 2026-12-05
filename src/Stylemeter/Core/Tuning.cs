@@ -107,6 +107,8 @@ namespace Stylemeter.Core
         public const float GitGudWindow = 5f;
         public const float LateKillWindow = 0.5f;
 
+        public const float CloseCallWindow = 1f;
+
         // Bonuses of BONUSES.md §1, §4-7 and §9-13. Distances are in game units (the screen is about 30 wide).
         public const int BigKillMinHp = 100;
         public const float AnimationCancelWindow = 0.4f;

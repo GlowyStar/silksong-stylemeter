@@ -178,6 +178,8 @@ namespace Stylemeter.Core
             if (hit.Kind == AttackKind.Skill && hit.Tool != Skills.CrossStitch && hit.Distance >= Tuning.HadoukenRange)
                 Give(Hero.Crest == Crests.Shaman ? Bonuses.VengefulSpirit : Bonuses.Hadouken, s);
             SetPiece(hit.Enemy.IsBoss);
+            if (Now - lastGraze <= Tuning.CloseCallWindow)
+                Give(Bonuses.CloseCall, s);
         }
 
         private BonusDef KillType(HitEvent hit, bool late)
