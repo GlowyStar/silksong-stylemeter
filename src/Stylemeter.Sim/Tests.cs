@@ -321,6 +321,10 @@ namespace Stylemeter.Sim
             e.OnHeroDamaged(7.03f, soft: false);
             e.Tick(8f, 1f, false);
             Check(e.Meter.InCombo && !Has(awards, "GRAZE"), "a near miss with a hit right after it is no GRAZE");
+            e.OnGraze(1.5f, Enemy(90));
+            e.Tick(1.7f, 0.4f, false);
+            e.OnHit(Hit(1.8f, Enemy(91), AttackKind.NeedleSide, 20, -5, killed: true));
+            Check(Has(awards, "CLOSE CALL"), "a kill within 1s of a graze is CLOSE CALL");
         }
 
         private static void Taunts()
@@ -470,3 +474,4 @@ namespace Stylemeter.Sim
         }
     }
 }
+
